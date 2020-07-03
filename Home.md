@@ -1,1 +1,13 @@
-Welcome to the rondesSuisses wiki!
+Contraintes du projet : 
+
+* TDD
+* Code reviews
+* Clean Architecture
+* CI
+
+Choix techniques : 
+* Node JS
+* React
+* Jest (framework de test)
+* Next.js
+* Circle CI
