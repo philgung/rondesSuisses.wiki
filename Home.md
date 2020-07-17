@@ -10,7 +10,6 @@ Choix techniques :
 * React
 * Jest (framework de test)
 * Next.js
-* Circle CI
 * Typescript
 
 Storybook : https://storybook.js.org/
